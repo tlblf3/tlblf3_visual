@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.tlblf3.visuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientMixin", "EntityMixin", "LivingEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

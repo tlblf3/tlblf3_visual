@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "tlblf3visuals",
+  "version": "${version}",
+  "name": "tlblf3 visuals",
+  "description": "Функциональные визуальные модули: ESP, tracers, nametags, fullbright, cooldowns, метки событий.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.tlblf3.visuals.Tlblf3Visuals"] },
+  "mixins": ["tlblf3visuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
